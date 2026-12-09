@@ -1,0 +1,224 @@
+<mujoco model="fourbar_flip">
+  <compiler angle="radian" meshdir="cad"/>
+
+  <option timestep="0.0005" impratio="100" integrator="implicitfast" cone="elliptic" />
+
+  <visual>
+    <headlight ambient="0.3 0.3 0.3" diffuse="0.6 0.6 0.6" specular="0 0 0" />
+  </visual>
+
+  <default>
+    <default class="leg">
+      <geom condim="6" friction="1 0.02 0.01" margin="0.001" />
+      <general ctrllimited="false" ctrlrange="-200 200" />
+      <default class="foot">
+        <geom size="0.021 0 0" type="cylinder" priority="1" solref="0.011731 1.6072" solimp="0.472998 0.72007 0.005409" />
+      </default>
+    </default>
+  </default>
+
+  <asset>
+    <texture type="skybox" colorspace="auto" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072" />
+    <texture type="2d" colorspace="auto" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8" width="300" height="300" />
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2" />
+    <material name="foot_rubber" specular="0" shininess="0" rgba="0.008 0.008 0.008 1" />
+    <mesh name="cad_mesh_6701zz_bearing" file="leg/_6701ZZ_bearing.stl" />
+    <mesh name="cad_mesh_6701zz_bearing_1" file="leg/_6701ZZ_bearing_1.stl" />
+    <mesh name="cad_mesh_ak80_6___ak80_9" file="leg/AK80_6___AK80_9.stl" />
+    <mesh name="cad_mesh_ak80_6___ak80_9_1" file="leg/AK80_6___AK80_9_1.stl" />
+    <mesh name="cad_mesh_ball_screw_pulley" file="leg/ball_screw_pulley.stl" />
+    <mesh name="cad_mesh_c_e6806zz" file="leg/C_E6806ZZ.stl" />
+    <mesh name="cad_mesh_c_e6806zz_1" file="leg/C_E6806ZZ_1.stl" />
+    <mesh name="cad_mesh_c_tbse0802_100_fc16_sc6_b" file="leg/C_TBSE0802_100_FC16_SC6_b.stl" />
+    <mesh name="cad_mesh_c_tbse0802_n" file="leg/C_TBSE0802_n.stl" />
+    <mesh name="cad_mesh_c_tff6_b" file="leg/C_TFF6_b.stl" />
+    <mesh name="cad_mesh_c_tfk6_b" file="leg/C_TFK6_b.stl" />
+    <mesh name="cad_mesh_c_tfk6_n" file="leg/C_TFK6_n.stl" />
+    <mesh name="cad_mesh_cover" file="leg/cover.stl" />
+    <mesh name="cad_mesh_encoder_support_bellow" file="leg/encoder_support_bellow.stl" />
+    <mesh name="cad_mesh_encoder_support_top" file="leg/encoder_support_Top.stl" />
+    <mesh name="cad_mesh_herringbone_gear__28_teeth_" file="leg/Herringbone_gear__28_teeth_.stl" />
+    <mesh name="cad_mesh_herringbone_gear__42_teeth_" file="leg/Herringbone_gear__42_teeth_.stl" />
+    <mesh name="cad_mesh_housing" file="leg/Housing.stl" />
+    <mesh name="cad_mesh_link" file="leg/Link.stl" />
+    <mesh name="cad_mesh_lmsbp6_15" file="leg/LMSBP6_15.stl" />
+    <mesh name="cad_mesh_motor_bearing" file="leg/motor_bearing.stl" />
+    <mesh name="cad_mesh_motor_bearing_holder" file="leg/motor_bearing_holder.stl" />
+    <mesh name="cad_mesh_motor_bearing_holder2" file="leg/motor_bearing_holder2.stl" />
+    <mesh name="cad_mesh_motor_coupling1" file="leg/Motor_Coupling1.stl" />
+    <mesh name="cad_mesh_motor_coupling2" file="leg/Motor_Coupling2.stl" />
+    <mesh name="cad_mesh_motor_mount" file="leg/Motor_mount.stl" />
+    <mesh name="cad_mesh_motor_pulley" file="leg/motor_pulley.stl" />
+    <mesh name="cad_mesh_part_1" file="leg/Part_1.stl" />
+    <mesh name="cad_mesh_rring_c_ext_6" file="leg/RRING_C_EXT_6.stl" />
+    <mesh name="cad_mesh_shank" file="leg/Shank.stl" />
+    <mesh name="cad_mesh_sus_rod_3_3mm_1" file="leg/sus_rod_3_3mm_1.stl" />
+    <mesh name="cad_mesh_thigh_in" file="leg/Thigh_in.stl" />
+    <mesh name="cad_mesh_thigh_in_1" file="leg/Thigh_in_1.stl" />
+    <mesh name="cad_mesh_thigh_in_2" file="leg/Thigh_in_2.stl" />
+    <mesh name="cad_mesh_thigh_out" file="leg/Thigh_out.stl" />
+    <mesh name="cad_mesh_vtm_baseplate" file="leg/VTM_Baseplate.stl" />
+    <mesh name="cad_mesh_vtm_link" file="leg/VTM_Link.stl" />
+    <mesh name="cad_mesh_vtm_topplate" file="leg/VTM_Topplate.stl" />
+    <mesh name="foot_cover_sector_mesh" file="assets/foot_cover_measured_ring.obj" />
+    <mesh name="boom_dynamic_mesh_all_part_base_1__solid1" file="boom/ALL_PART_BASE_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_base_botttom_bearing_1_____1" file="boom/base_botttom_bearing_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_base_for_bottom_1_____1" file="boom/BASE_FOR_bottom_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_base_for_left_1_____1" file="boom/BASE_FOR_left_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_base_for_middle_1_____1" file="boom/BASE_FOR_middle_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_base_for_right_1_____1" file="boom/BASE_FOR_right_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_bottom_part_1__solid1" file="boom/BOTTOM_PART_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_bottom_part_1__solid1_1" file="boom/BOTTOM_PART_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_bottom_part_1__solid1_2" file="boom/BOTTOM_PART_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_bottom_part_1__solid1_3" file="boom/BOTTOM_PART_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_bottom_part_1_____1" file="boom/BOTTOM_PART_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_c_fl6905zz_1__solid1" file="boom/C_FL6905ZZ_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_carbon_1__solid1" file="boom/CARBON_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_carbon_link_connector_back_1_____1" file="boom/carbon_link_connector_back_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_carbon_link_connector_top_1_____1" file="boom/carbon_link_connector_top_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_cover_bottom_bearing_1_____1" file="boom/cover_bottom_bearing_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_e_dnf3030_200_5__solid1" file="boom/E_DNF3030_200_5__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_e_dnf3030_200_5__solid1_1" file="boom/E_DNF3030_200_5__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_e_dnf3030_200_5__solid1_2" file="boom/E_DNF3030_200_5__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_e_dnf3030_200_5__solid1_3" file="boom/E_DNF3030_200_5__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_encoder_1_____1" file="boom/ENCODER_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_encoder_housing_botttom_1_____1" file="boom/encoder_housing_botttom_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_rail_support_boom_1__solid3" file="boom/rail_support_boom_1__Solid3.stl" />
+    <mesh name="boom_dynamic_mesh_rail_support_boom_1__solid3_1" file="boom/rail_support_boom_1__Solid3_1.stl" />
+    <mesh name="boom_dynamic_mesh_rail_support_boom_1_____1" file="boom/rail_support_boom_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_sfl6800zz_1_____1" file="boom/SFL6800ZZ_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_shaft_e_psfrrga10_84_p70_3_1__solid1" file="boom/SHAFT_E_PSFRRGA10_84_P70_3_1__Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_solid1" file="boom/Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_solid1_1" file="boom/Solid1.stl" />
+    <mesh name="boom_dynamic_mesh_top_housing_1_____1" file="boom/top_housing_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_top_housing_encoder_1_____1" file="boom/top_housing_ENCODER_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh_upper_bearing_cover_1_____1" file="boom/UPPER_BEARING_COVER_1_____1.stl" />
+    <mesh name="boom_dynamic_mesh___107_____1" file="boom/__107_____1.stl" />
+    <mesh name="boom_dynamic_mesh___107_____1_1" file="boom/__107_____1.stl" />
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="0 0 0.05" type="plane" conaffinity="3" friction="1 0.02 0.01" solref="0.011731 1.6072" solimp="0.472998 0.72007 0.005409" margin="0.001" material="groundplane" />
+    <light pos="0 0 1.5" dir="0 0 -1" type="directional" />
+    <body name="boom_fixed_visual">
+      <geom name="boom_dynamic_all_part_base_1__solid1" pos="1.55077e-07 -2.60592e-07 0.249892" quat="0.559525 0.559517 0.432362 0.432361" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_all_part_base_1__solid1" />
+      <geom name="boom_dynamic_base_botttom_bearing_1_____1" pos="0 0 0.278892" quat="0.432363 0.559521 0.432357 -0.559523" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_base_botttom_bearing_1_____1" />
+      <geom name="boom_dynamic_bottom_part_1__solid1" pos="0.0327589 0.125662 0.0495576" quat="0.0864481 -0.988108 0.126677 -0.0110827" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_bottom_part_1__solid1" />
+      <geom name="boom_dynamic_bottom_part_1__solid1_1" pos="0.125664 -0.0327609 0.0495594" quat="0.0532909 -0.609124 0.788271 -0.0689722" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_bottom_part_1__solid1_1" />
+      <geom name="boom_dynamic_bottom_part_1__solid1_2" pos="-0.125662 0.0327573 0.0495574" quat="0.0689626 -0.788271 -0.609124 0.0532911" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_bottom_part_1__solid1_2" />
+      <geom name="boom_dynamic_bottom_part_1__solid1_3" pos="-0.0323715 -0.125757 0.0495575" quat="0.0110844 -0.126677 -0.988108 0.0864502" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_bottom_part_1__solid1_3" />
+      <geom name="boom_dynamic_bottom_part_1_____1" pos="4.07644e-09 -1.62465e-08 0.276892" quat="0.701369 0.701364 -0.0899192 -0.0899145" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_bottom_part_1_____1" />
+      <geom name="boom_dynamic_c_fl6905zz_1__solid1" pos="-5.09555e-09 2.03081e-08 0.281392" quat="0.432363 0.559521 0.432357 -0.559523" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_c_fl6905zz_1__solid1" />
+      <geom name="boom_dynamic_cover_bottom_bearing_1_____1" pos="-4.62573e-08 6.52021e-08 0.285892" quat="0.559525 0.559517 0.432362 0.432361" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_cover_bottom_bearing_1_____1" />
+      <geom name="boom_dynamic_e_dnf3030_200_5__solid1" pos="-0.112983 0.0139216 0.148099" quat="0.393034 -0.468398 0.606154 -0.50863" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.498039 0.498039 0.498039 1" mesh="boom_dynamic_mesh_e_dnf3030_200_5__solid1" />
+      <geom name="boom_dynamic_e_dnf3030_200_5__solid1_1" pos="0.0139226 0.112984 0.148099" quat="0.0817366 -0.0974098 -0.759825 0.637571" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.498039 0.498039 0.498039 1" mesh="boom_dynamic_mesh_e_dnf3030_200_5__solid1_1" />
+      <geom name="boom_dynamic_e_dnf3030_200_5__solid1_2" pos="-0.0135351 -0.113078 0.148099" quat="0.637569 -0.759826 0.0974108 -0.0817374" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.498039 0.498039 0.498039 1" mesh="boom_dynamic_mesh_e_dnf3030_200_5__solid1_2" />
+      <geom name="boom_dynamic_e_dnf3030_200_5__solid1_3" pos="0.112985 -0.0139237 0.148101" quat="0.508622 -0.606161 -0.468398 0.393034" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.498039 0.498039 0.498039 1" mesh="boom_dynamic_mesh_e_dnf3030_200_5__solid1_3" />
+      <geom name="boom_dynamic_upper_bearing_cover_1_____1" pos="-6.20354e-08 1.94851e-06 0.292891" quat="0.359889 -0.35989 0.608672 -0.608669" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_upper_bearing_cover_1_____1" />
+    </body>
+    <body name="boom_yaw_body" pos="0 0 0.278892">
+      <inertial pos="-0.000123908 -0.00185487 0.0399249" quat="0.726981 0.677927 0.109145 -0.00113564" mass="0.226" diaginertia="0.000276168 0.000231492 0.00016934" />
+      <joint name="boom_yaw" pos="0 0 0" axis="0 0 1" limited="false" />
+      <geom name="boom_dynamic_base_for_bottom_1_____1" pos="0.000622495 -0.0299933 0.0500001" quat="1.06369e-06 0.699732 0.714406 -1.5073e-06" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_base_for_bottom_1_____1" />
+      <geom name="boom_dynamic_base_for_left_1_____1" pos="0.000622502 -0.0299933 0.0499816" quat="1.06369e-06 0.699732 0.714406 -1.5073e-06" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_base_for_left_1_____1" />
+      <geom name="boom_dynamic_base_for_middle_1_____1" pos="0.000622418 -0.0299934 0.0499816" quat="1.06369e-06 0.699732 0.714406 -1.5073e-06" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_base_for_middle_1_____1" />
+      <geom name="boom_dynamic_base_for_right_1_____1" pos="0.000622585 -0.0299932 0.0499817" quat="1.06369e-06 0.699732 0.714406 -1.5073e-06" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_base_for_right_1_____1" />
+      <geom name="boom_dynamic_encoder_housing_botttom_1_____1" pos="0.0406139 -0.0291633 0.0499815" quat="0.699732 -1.35289e-07 2.45517e-06 0.714406" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_encoder_housing_botttom_1_____1" />
+      <geom name="boom_dynamic_sfl6800zz_1_____1" pos="-6.17681e-08 1.96139e-06 0.0149993" quat="0.494786 -0.505159 0.494784 0.505162" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_sfl6800zz_1_____1" />
+      <geom name="boom_dynamic_solid1" pos="0.0193526 0.0314085 0.0499814" quat="0.714403 -5.59426e-07 -1.9921e-06 -0.699734" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_solid1" />
+      <geom name="boom_dynamic_solid1_1" pos="0.0204563 -0.02178 0.0499816" quat="0.714407 -2.45517e-06 -1.35288e-07 -0.699731" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_solid1_1" />
+      <geom name="boom_dynamic_top_housing_1_____1" pos="-6.0891e-08 1.94489e-06 0.0159993" quat="0.505161 0.505162 -0.494784 -0.494785" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_top_housing_1_____1" />
+      <geom name="boom_dynamic_top_housing_encoder_1_____1" pos="-6.0891e-08 1.94489e-06 0.0159993" quat="0.505161 0.505162 -0.494784 -0.494785" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_top_housing_encoder_1_____1" />
+      <geom name="boom_dynamic___107_____1" pos="0.0233536 -0.0460251 0.0485115" quat="0.505159 -0.494788 -0.505162 -0.494783" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh___107_____1" />
+      <geom name="boom_dynamic___107_____1_1" pos="0.00262735 -0.00141387 0.0234993" quat="5.01467e-07 -0.699731 -0.714407 -2.68791e-06" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh___107_____1_1" />
+      <body name="boom_pitch_body" pos="0.0192903 0.0344078 0.0499814">
+        <inertial pos="0.959201 -0.0141338 0.16488" quat="-0.0098262 0.644379 0.00512707 0.764626" mass="0.786" diaginertia="0.446411 0.446353 0.000325993" />
+        <joint name="boom_pitch" pos="0 0 0" axis="-0.0207438 0.999785 -3.62922e-06" limited="false" />
+        <geom name="boom_dynamic_carbon_1__solid1" pos="0.0237968 -0.481452 0.00235244" quat="0.00792587 -0.645033 -0.0066961 -0.764084" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_carbon_1__solid1" />
+        <geom name="boom_dynamic_carbon_link_connector_back_1_____1" pos="0.0204176 -0.0335836 0.00335555" quat="0.703944 0.705174 -0.0522145 0.0668339" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_carbon_link_connector_back_1_____1" />
+        <geom name="boom_dynamic_carbon_link_connector_top_1_____1" pos="0.0204176 -0.0335836 0.00335555" quat="0.703944 0.705174 -0.0522145 0.0668339" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_carbon_link_connector_top_1_____1" />
+        <geom name="boom_dynamic_encoder_1_____1" pos="0.00145207 -0.0699849 2.51374e-07" quat="0.00792412 -0.645036 -0.00669218 -0.764082" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_encoder_1_____1" />
+        <geom name="boom_dynamic_rail_support_boom_1__solid3" pos="1.98459 0.00718535 0.344602" quat="0.705175 -0.703943 -0.0668379 -0.0522131" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_rail_support_boom_1__solid3" />
+        <geom name="boom_dynamic_rail_support_boom_1__solid3_1" pos="1.98459 0.00718535 0.344602" quat="0.705175 -0.703943 -0.0668379 -0.0522131" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_rail_support_boom_1__solid3_1" />
+        <geom name="boom_dynamic_rail_support_boom_1_____1" pos="1.98459 0.00718535 0.344602" quat="0.705175 -0.703943 -0.0668379 -0.0522131" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_rail_support_boom_1_____1" />
+        <geom name="boom_dynamic_shaft_e_psfrrga10_84_p70_3_1__solid1" pos="-0.00016595 0.00799828 -2.90338e-08" quat="0.0601403 -0.711867 0.69725 -0.058908" type="mesh" contype="0" conaffinity="0" group="1" mass="0" rgba="0.28 0.3 0.33 1" mesh="boom_dynamic_mesh_shaft_e_psfrrga10_84_p70_3_1__solid1" />
+        <body name="robot_boom_mount" pos="2.06655 0.00888661 0.375506" quat="0.697249 -0.0589091 -0.0601413 0.711868">
+          <body name="base" childclass="leg">
+            <inertial pos="0 0 0" mass="0.887808" diaginertia="0.0031986 0.0031986 0.0031986" />
+            <geom size="0.06 0.03 0.025" type="box" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 0" />
+            <geom name="cad_ak80_6___ak80_9" pos="0 0.0355 -0.025" quat="0.660827 0.660827 0.25161 -0.25161" type="mesh" contype="14" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_ak80_6___ak80_9" />
+            <geom name="cad_ak80_6___ak80_9_1" pos="-4.67209e-08 0.13035 -0.0250001" quat="0.707107 0.707107 0 0" type="mesh" contype="14" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_ak80_6___ak80_9_1" />
+            <geom name="cad_motor_bearing" pos="-3.68812e-08 0.0415 -0.0250001" quat="0.980785 -1.80131e-06 0.19509 3.58303e-07" type="mesh" contype="14" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_motor_bearing" />
+            <geom name="cad_motor_bearing_holder" pos="-4.67209e-08 0.0505 -0.0250001" quat="0.69352 0.69352 0.13795 -0.13795" type="mesh" contype="14" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_motor_bearing_holder" />
+            <geom name="cad_motor_bearing_holder2" pos="-3.40698e-08 0.0395 -0.025" quat="0.980785 -1.80131e-06 0.19509 3.58303e-07" type="mesh" contype="14" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_motor_bearing_holder2" />
+            <geom name="cad_motor_coupling1" pos="-3.40698e-08 0.08 -0.025" quat="0.661156 0.661156 0.250745 -0.250745" type="mesh" contype="14" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_motor_coupling1" />
+            <geom name="cad_motor_coupling2" pos="-6.65083e-08 0.07985 -0.0250001" quat="0.660827 0.660827 0.25161 -0.25161" type="mesh" contype="14" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_motor_coupling2" />
+            <body name="thigh" pos="0 0 -0.025">
+              <inertial pos="0 0 -0.10943" mass="0.98583" diaginertia="0.003234 0.003234 0.0002" />
+              <joint name="hip" pos="0 0 0" axis="0 1 0" damping="0.312066" frictionloss="0.238254" />
+              <geom size="0.02 0.125" pos="0 0 -0.125" type="capsule" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 0" />
+              <geom name="cad_c_e6806zz" pos="0.25 0.07975 -0.250001" quat="0.499999 0.499999 0.500001 -0.500001" type="mesh" contype="2" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.747059 0.747059 0.749019 1" mesh="cad_mesh_c_e6806zz" />
+              <geom name="cad_c_e6806zz_1" pos="0.25 0.07985 -0.250001" quat="0.499999 0.499999 0.500001 -0.500001" type="mesh" contype="2" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.747059 0.747059 0.749019 1" mesh="cad_mesh_c_e6806zz_1" />
+              <geom name="cad_thigh_in" pos="0 0.001 0" quat="0.707107 0.707107 2.82843e-07 -2.82843e-07" type="mesh" contype="2" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.262745 0.282353 0.301961 1" mesh="cad_mesh_thigh_in" />
+              <geom name="cad_thigh_in_1" pos="2.37255e-07 0.001 6.00049e-08" quat="0.707107 0.707107 2.82843e-07 -2.82843e-07" type="mesh" contype="2" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.262745 0.282353 0.301961 1" mesh="cad_mesh_thigh_in_1" />
+              <geom name="cad_thigh_in_2" pos="0 0.07985 0" quat="0.707107 0.707107 2.82843e-07 -2.82843e-07" type="mesh" contype="2" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.747059 0.747059 0.749019 1" mesh="cad_mesh_thigh_in_2" />
+              <geom name="cad_thigh_out" pos="2e-07 0.08005 0" quat="0.707107 0.707107 2.82843e-07 -2.82843e-07" type="mesh" contype="2" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.747059 0.747059 0.749019 1" mesh="cad_mesh_thigh_out" />
+              <body name="crank">
+                <inertial pos="0 0 0.02078" mass="0.437" diaginertia="0.000628 0.000628 0.000628" />
+                <joint name="knee_motor" pos="0 0 0" axis="0 1 0" springref="0.0327687" armature="0.00795495" damping="0.14963" frictionloss="0.246893" />
+                <geom size="0.008 0.015" pos="0 0 0.015" quat="0 1 0 0" type="capsule" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 0" />
+                <geom name="cad_6701zz_bearing" pos="-0.0220015 -0.0210002 -0.0703995" quat="0.707108 -9.65919e-06 7.06186e-06 -0.707105" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.439216 0.47451 0.501961 1" mesh="cad_mesh_6701zz_bearing" />
+                <geom name="cad_6701zz_bearing_1" pos="-0.0220012 -0.0210001 -0.0704995" quat="1.58879e-11 -8.65036e-06 -1.8366e-06 -1" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.439216 0.47451 0.501961 1" mesh="cad_mesh_6701zz_bearing_1" />
+                <geom name="cad_ball_screw_pulley" pos="0.00499877 -0.0210001 -0.0705" quat="1.5888e-11 -8.65036e-06 -1.8366e-06 -1" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_ball_screw_pulley" />
+                <geom name="cad_c_tbse0802_100_fc16_sc6_b" pos="-2.49244e-08 0.07985 -0.000799864" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_c_tbse0802_100_fc16_sc6_b" />
+                <geom name="cad_c_tbse0802_n" pos="1.58606e-07 -0.12185 0.0125688" quat="0.101364 -0.101363 0.699805 0.699803" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_c_tbse0802_n" />
+                <geom name="cad_c_tff6_b" pos="-2.40192e-08 0.0798495 7.50196e-08" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_c_tff6_b" />
+                <geom name="cad_c_tfk6_b" pos="-1.83437e-08 0.07985 9.41974e-08" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_c_tfk6_b" />
+                <geom name="cad_c_tfk6_n" pos="4.47483e-08 0.07985 0.0015001" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_c_tfk6_n" />
+                <geom name="cad_cover" pos="-0.0220013 -0.0480001 -0.0704994" quat="0.707108 4.81804e-06 7.41541e-06 0.707105" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.360157 0.389098 0.411608 1" mesh="cad_mesh_cover" />
+                <geom name="cad_encoder_support_bellow" pos="-0.0219993 -0.021 0.0375005" quat="0.499994 0.500004 0.500006 0.499996" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.451 0.451 0.451 1" mesh="cad_mesh_encoder_support_bellow" />
+                <geom name="cad_encoder_support_top" pos="-0.021999 -0.021 0.0534005" quat="0.500007 0.499995 -0.499994 -0.500004" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.451 0.451 0.451 1" mesh="cad_mesh_encoder_support_top" />
+                <geom name="cad_herringbone_gear__28_teeth_" pos="-0.0220013 0.00599991 -0.0704996" quat="0.707108 -7.4154e-06 4.81807e-06 -0.707105" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_herringbone_gear__28_teeth_" />
+                <geom name="cad_herringbone_gear__42_teeth_" pos="-0.0220014 -0.0480002 -0.0703994" quat="8.22289e-12 -1.18236e-05 -1.83661e-06 -1" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.439216 0.47451 0.501961 1" mesh="cad_mesh_herringbone_gear__42_teeth_" />
+                <geom name="cad_lmsbp6_15" pos="4.1471e-07 0.08035 0.0218208" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_lmsbp6_15" />
+                <geom name="cad_motor_mount" pos="-0.0220014 -0.0480001 -0.0704994" quat="0.707107 5.76318e-06 8.36053e-06 0.707107" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.360157 0.389098 0.411608 1" mesh="cad_mesh_motor_mount" />
+                <geom name="cad_motor_pulley" pos="-0.0220014 -0.0480002 -0.0703994" quat="0.707108 -9.65919e-06 7.06186e-06 -0.707105" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_motor_pulley" />
+                <geom name="cad_part_1" pos="-0.0220001 -0.0479998 -0.0084994" quat="8.36055e-06 -5.76315e-06 -0.707109 -0.707104" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.28 0.3 0.33 1" mesh="cad_mesh_part_1" />
+                <geom name="cad_rring_c_ext_6" pos="2.51064e-08 0.07985 -0.000199884" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_rring_c_ext_6" />
+                <geom name="cad_sus_rod_3_3mm_1" pos="-2.40192e-08 0.07985 7.50196e-08" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_sus_rod_3_3mm_1" />
+                <geom name="cad_vtm_baseplate" pos="0 0.07985 0" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_vtm_baseplate" />
+                <geom name="cad_vtm_link" pos="3.33399e-07 0.07985 0.0218208" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_vtm_link" />
+                <geom name="cad_vtm_topplate" pos="-3.36081e-08 0.0798495 7.78573e-08" quat="0.101376 0.101376 -0.699802 0.699802" type="mesh" contype="18" conaffinity="0" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.55 0.55 0.55 1" mesh="cad_mesh_vtm_topplate" />
+                <body name="coupler" pos="0 0 0.03">
+                  <inertial pos="0 0 -0.10659" mass="0.15002" diaginertia="0.001235 0.001235 5e-05" />
+                  <joint name="input_arm_slide" pos="0 0 0" axis="0 0 1" type="slide" solreflimit="0.001" solimplimit="0.9999 0.9999" limited="true" range="-0.02 0" armature="201.247" />
+                  <joint name="cpin" pos="0 0 0" axis="0 1 0" damping="0.0004" />
+                  <geom size="0.006 0.125" pos="0 0 -0.125" type="capsule" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 0" />
+                  <geom name="cad_link" pos="-0.00146038 0.08075 0.00804699" quat="0.706073 0.706073 0.0382307 -0.0382307" type="mesh" contype="2" conaffinity="4" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.439216 0.435294 0.431373 1" mesh="cad_mesh_link" />
+                </body>
+              </body>
+              <body name="calf" pos="0 0 -0.25">
+                <inertial pos="0 0 -0.1138" mass="0.23934" diaginertia="0.002689 0.002689 5e-05" />
+                <joint name="knee" pos="0 0 0" axis="0 1 0" springref="0.0327687" damping="0.02309" />
+                <geom name="foot_cover_vis" pos="0 -0.0211 -0.25" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" material="foot_rubber" mesh="foot_cover_sector_mesh" />
+                <geom size="0.015 0.125" pos="0 0 -0.125" type="capsule" contype="0" conaffinity="0" rgba="0.5 0.5 0.5 0" />
+                <geom name="foot" class="foot" size="0.021 0.0065" pos="0 -0.0211 -0.25" quat="0.707107 0.707107 0 0" rgba="0.5 0.5 0.5 0" />
+                <geom name="cad_housing" pos="-0.24428 0.07975 -0.0531726" quat="0.443651 0.443651 -0.550612 0.550612" type="mesh" contype="2" conaffinity="24" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.747059 0.747059 0.749019 1" mesh="cad_mesh_housing" />
+                <geom name="cad_shank" pos="-0.24428 0.07975 -0.0531728" quat="0.443653 0.443653 -0.55061 0.55061" type="mesh" contype="2" conaffinity="24" condim="3" group="1" solref="0.001" solimp="0.95 0.99 0.0005" margin="0.003" rgba="0.747059 0.747059 0.749019 1" mesh="cad_mesh_shank" />
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <equality>
+    <connect body1="coupler" body2="calf" anchor="0 0 -0.25" solref="0.0008" />
+  </equality>
+
+  <actuator>
+    <general name="hip_motor" joint="hip" />
+    <general name="knee_motor" joint="knee_motor" />
+  <position name="arm_servo" joint="input_arm_slide" kp="20000.0" kv="200.0" ctrlrange="-0.019999999999999997 0.0" ctrllimited="true" forcelimited="false" /></actuator>
+</mujoco>

@@ -1,0 +1,47 @@
+{
+ "args": {
+  "task": "horizontal",
+  "robot": "cvt",
+  "algo": "ppo",
+  "seed": 3,
+  "iters": 1000,
+  "n_envs": 8192,
+  "n_steps": 16,
+  "lr": null,
+  "clip": null,
+  "lam": null,
+  "init": null,
+  "start_deg": null,
+  "arm_zero30": false,
+  "l_rate": null,
+  "arm_fixed_mm": null,
+  "tag": "long",
+  "hidden": null,
+  "len_log_std": null,
+  "out": "runs_long"
+ },
+ "algo": {
+  "algo": "ppo",
+  "n_steps": 16,
+  "gamma": 0.99,
+  "lam": 0.95,
+  "lr": 0.0003,
+  "epochs": 5,
+  "minibatches": 4,
+  "clip": 0.2,
+  "vf_coef": 1.0,
+  "ent_coef": 0.0,
+  "max_grad_norm": 1.0,
+  "target_kl": 0.01,
+  "adaptive_lr": true,
+  "init_log_std": -0.5,
+  "hidden": [
+   256,
+   256,
+   128
+  ],
+  "len_log_std": null
+ },
+ "model": "boom_cvt",
+ "model_sha256": "09fb4ea656c8d6eb054f14695572ccd440ef9b6caea27f8b74b490258f5626b7"
+}

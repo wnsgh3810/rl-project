@@ -1,0 +1,7 @@
+# Python 3.11, NVIDIA GPU. Install PyTorch with CUDA 12.8 first (RTX 50xx needs cu128 or newer):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+numpy
+matplotlib
+mujoco==3.9.0
+mujoco-warp==4.1.0   # MuJoCo on the GPU (pulls warp-lang 1.20.0)

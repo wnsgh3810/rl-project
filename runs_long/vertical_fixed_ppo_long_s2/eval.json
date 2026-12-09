@@ -1,0 +1,16 @@
+{
+ "metric_mean_nofail": 0.8846642971038818,
+ "metric_mean": 0.8846642971038818,
+ "metric_std": 0.0027146311476826668,
+ "metric_median": 0.8847048282623291,
+ "metric_max": 0.8912886381149292,
+ "metric_min": 0.878528356552124,
+ "fall_rate": 0.0,
+ "land_rate": 1.0,
+ "return_mean": 6.590209007263184,
+ "n": 512,
+ "z_hip_land_mean": 0.0,
+ "simulator": "MuJoCo Warp, canonical full model rail_fixed",
+ "train_wall_s": 452.89641404151917,
+ "env_steps": 78643200
+}
